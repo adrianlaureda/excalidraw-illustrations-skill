@@ -4,6 +4,10 @@ Skill para Claude Code que genera ilustraciones conceptuales estilo Excalidraw (
 
 Ideal para material educativo, diapositivas y diagramas conceptuales.
 
+## Creditos
+
+Este skill esta inspirado en el trabajo de **[Ray Amjad](https://github.com/theramjad)**, cuyas ilustraciones estilo Excalidraw generadas con IA demostraron el potencial de combinar prompts narrativos detallados con imagenes de referencia para obtener resultados de alta calidad. Su enfoque de composicion visual (texto integrado en bocadillos y marcos, escenas narrativas ricas en iconos) fue la base para disenar la plantilla de prompts de este skill.
+
 ## Ejemplos
 
 | Prompt | Resultado |
